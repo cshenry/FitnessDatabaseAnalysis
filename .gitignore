@@ -1,3 +1,6 @@
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
 # Data directories
 notebooks/genomes/
 notebooks/nboutput/fitness_data/
