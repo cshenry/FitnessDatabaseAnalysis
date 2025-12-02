@@ -1,0 +1,4 @@
+# Data directories
+notebooks/genomes/
+notebooks/nboutput/fitness_data/
+notebooks/nboutput/genomes.tgz
